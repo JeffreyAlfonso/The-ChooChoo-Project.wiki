@@ -6,4 +6,10 @@ Welcome To The Home!
 
 This is the home for all related wiki pages for the Project.
 
+**Need Help?**
 
+Look to your right to find the sidebar. This is an index of all the wikik pages for the project.
+
+The Sidebar includes the following;
+
+-A resource page, including basic Arduino resources for functionality and capabilities of programming with an Arduino
