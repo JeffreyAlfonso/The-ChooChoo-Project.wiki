@@ -8,7 +8,7 @@ This is the home for all related wiki pages for the Project.
 
 **Need Help?**
 
-Look to your right to find the sidebar. This is an index of all the wikik pages for the project.
+Look to your right to find the sidebar. This is an index of all the wiki pages available on this project.
 
 The Sidebar includes the following;
 
