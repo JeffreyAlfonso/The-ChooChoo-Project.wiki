@@ -12,4 +12,4 @@ Look to your right to find the sidebar. This is an index of all the wiki pages a
 
 The Sidebar includes the following;
 
--A resource page, including basic Arduino resources for functionality and capabilities of programming with an Arduino
+-An Arduino resource page, including basic Arduino resources for functionality and capabilities of programming with an Arduino
