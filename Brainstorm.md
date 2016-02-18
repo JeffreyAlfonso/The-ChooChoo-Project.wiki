@@ -4,4 +4,4 @@ This is a page which includes conceptual projects;
 
 ![](https://lh3.googleusercontent.com/-RdC6ZPlJCkY/UXXx8XxPLGI/AAAAAAAAGJg/zgn9Q2wRxAE/w426-h444/stopwatch-arduino_bb.png)
 
-**This page is to be kept. Hands off**
+**This page is to be kept for later reference. Do not touch and keep hands off**
