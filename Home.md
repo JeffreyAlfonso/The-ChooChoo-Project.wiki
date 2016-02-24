@@ -13,3 +13,5 @@ Look to your right to find the sidebar. This is an index of all the wiki pages a
 The Sidebar includes the following;
 
 -An Arduino resource page, including basic Arduino resources for functionality and capabilities of programming with an Arduino
+
+-A ComputerCraft resource page, including all tutorials and helpful links for ComputerCraft resources
