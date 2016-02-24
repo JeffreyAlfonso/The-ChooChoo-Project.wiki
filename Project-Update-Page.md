@@ -2,6 +2,8 @@
 
 Day 1: Dropped from orbit into the project
 
+![](http://45.media.tumblr.com/tumblr_md1llk6NUC1rwnp75o1_r1_400.gif)
+
 Day 2: Analyze the current situation
 
 ![](https://45.media.tumblr.com/ca483640b84bbc951d6ba3ab76e2a7f3/tumblr_nhbintftOI1tzye0xo1_500.gif)
