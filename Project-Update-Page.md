@@ -1,5 +1,9 @@
 ![](http://49.media.tumblr.com/dd035df749edf6cc668e8e002e5f8219/tumblr_mpgdt1x5ln1syynfyo1_500.gif)
 
-Day 1 : Dropped from orbit into the project
+Day 1: Dropped from orbit into the project
 
 Day 2: Analyze the current situation
+
+![](https://45.media.tumblr.com/ca483640b84bbc951d6ba3ab76e2a7f3/tumblr_nhbintftOI1tzye0xo1_500.gif)
+
+Day 3:Select an objective
