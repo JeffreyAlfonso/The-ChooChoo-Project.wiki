@@ -15,3 +15,7 @@ The Sidebar includes the following;
 -An Arduino resource page, including basic Arduino resources for functionality and capabilities of programming with an Arduino
 
 -A ComputerCraft resource page, including all tutorials and helpful links for ComputerCraft resources
+
+-A Project Brainstorm page, including all drafted ideas as a project.
+
+-An Update page, to view the project's progress and look at some sick gifs.
