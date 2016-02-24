@@ -5,3 +5,7 @@ Hello! This page is dedicated to all resources for ComputerCraft!
 -Hub for all ComputerCraft tutorials
 
 http://www.computercraft.info/wiki/Tutorials
+
+-Turtle Forums (links on page)
+
+http://www.computercraft.info/wiki/Turtle_Upgrade_IDs
