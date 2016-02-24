@@ -2,7 +2,9 @@ This is a page which includes conceptual projects;
 
 Minecraft Projects
 
+-Rubix cube
 
+![](http://i.imgur.com/6wuN34Y.gif)
 
 
 
