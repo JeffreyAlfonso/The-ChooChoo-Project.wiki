@@ -9,3 +9,7 @@ Day 2: Analyze the current situation
 ![](https://45.media.tumblr.com/ca483640b84bbc951d6ba3ab76e2a7f3/tumblr_nhbintftOI1tzye0xo1_500.gif)
 
 Day 3:Select an objective
+
+![](http://vignette4.wikia.nocookie.net/halo/images/4/48/Halo_Starry_Night.gif/revision/latest?cb=20150404102422)
+
+Day 4: Hit em hard marines.
