@@ -10,6 +10,8 @@ http://www.computercraft.info/wiki/Tutorials
 
 http://www.computercraft.info/wiki/Turtle_Upgrade_IDs
 
+![](http://i271.photobucket.com/albums/jj149/AmorinhaStar/animacin1du7.gif)
+
 -Lua Reference Guide
 
 http://www.lua.org/manual/5.1/manual.html
