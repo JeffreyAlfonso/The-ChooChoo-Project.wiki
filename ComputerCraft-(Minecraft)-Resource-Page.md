@@ -20,5 +20,4 @@ http://www.lua.org/manual/5.1/manual.html
 
 http://computercraft.info/wiki/Wireless_Modem
 
-![](http://computercraft.info/wiki/images/d/d8/Empty-crafting-table.png)
--How to build a computer
+![](http://computercraft.info/wiki/images/4/40/Grid_Gold_Ingot.png)
