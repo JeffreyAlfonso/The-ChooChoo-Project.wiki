@@ -15,3 +15,7 @@ http://www.computercraft.info/wiki/Turtle_Upgrade_IDs
 -Lua Reference Guide
 
 http://www.lua.org/manual/5.1/manual.html
+
+-Wireless modem guide
+
+http://computercraft.info/wiki/Wireless_Modem
