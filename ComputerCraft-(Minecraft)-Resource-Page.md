@@ -21,3 +21,9 @@ http://www.lua.org/manual/5.1/manual.html
 http://computercraft.info/wiki/Wireless_Modem
 
 ![](https://media.giphy.com/media/STUAgwgXPdZDO/giphy.gif)
+
+-How it feels to use a Wireless turtle
+
+-turtle Commands
+
+http://computercraft.info/wiki/Turtle_(API)
