@@ -19,3 +19,6 @@ http://www.lua.org/manual/5.1/manual.html
 -Wireless modem guide
 
 http://computercraft.info/wiki/Wireless_Modem
+
+![](http://computercraft.info/wiki/images/d/d8/Empty-crafting-table.png)
+-How to build a computer
