@@ -13,3 +13,7 @@ Day 3: Select an objective
 ![](http://vignette4.wikia.nocookie.net/halo/images/4/48/Halo_Starry_Night.gif/revision/latest?cb=20150404102422)
 
 Day 4: Hit em hard marines.
+
+![](https://media.giphy.com/media/HLVaSfn98yRLW/giphy.gif)
+
+Day 5: We're back
