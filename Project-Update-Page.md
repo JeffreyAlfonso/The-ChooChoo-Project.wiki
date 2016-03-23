@@ -17,3 +17,5 @@ Day 4: Hit em hard marines.
 ![](https://media.giphy.com/media/HLVaSfn98yRLW/giphy.gif)
 
 Day 5: We're back
+
+Day 6: Doing Stuff
