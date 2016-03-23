@@ -18,4 +18,6 @@ Day 4: Hit em hard marines.
 
 Day 5: We're back
 
+![](http://33.media.tumblr.com/535fdcd983304ff285233e7c59dc10b5/tumblr_njd6xckZFZ1th56iho1_500.gif)
+
 Day 6: Doing Stuff
