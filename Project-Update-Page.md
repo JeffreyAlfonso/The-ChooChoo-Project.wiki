@@ -23,3 +23,7 @@ Day 5: We're back
 Day 6: Doing Stuff
 
 ![](http://i.imgur.com/iEhYvGy.gif)
+
+Day 7: Learning to program
+
+![](http://static.fjcdn.com/gifs/Halo_ddba39_5442597.gif)
