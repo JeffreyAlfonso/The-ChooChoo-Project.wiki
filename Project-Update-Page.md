@@ -27,3 +27,7 @@ Day 6: Doing Stuff
 Day 7: Learning to program
 
 ![](http://static.fjcdn.com/gifs/Halo_ddba39_5442597.gif)
+
+Day 8: Designing layout and working on code
+
+![](http://i.imgur.com/fYvYZNx.gif)
