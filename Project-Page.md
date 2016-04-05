@@ -10,4 +10,4 @@ Section 3: How will it look? Simple, a prototype has been made that outlines the
 
 ![](http://s24.postimg.org/i6tjoz211/track.png)
 
-Section 4: How far into this project are we? The easiest question of all. There exists a project update page which includes cute gifs and short updates. Code is uploaded into the code section of this page.
+Section 4: How far into this project are we? The easiest question of all. There exists a project update page which includes cute gifs and short updates. Code is uploaded into the code section of this page under a Read.me called Turtle Tinkering.
