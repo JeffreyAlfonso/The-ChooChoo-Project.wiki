@@ -31,3 +31,7 @@ Day 7: Learning to program
 Day 8: Designing layout and working on code
 
 ![](http://i.imgur.com/fYvYZNx.gif)
+
+Day 9: Progress ensues 
+
+![](http://stream1.gifsoup.com/view4/1569416/halo-2-loading-screen-o.gif)
