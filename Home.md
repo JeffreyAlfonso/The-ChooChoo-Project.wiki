@@ -18,4 +18,6 @@ The Sidebar includes the following;
 
 -A Project Brainstorm page, including all drafted ideas as a project.
 
+-A Project Page which includes project details and answers questions about the project.
+
 -An Update page, to view the project's progress and look at some sick gifs.
