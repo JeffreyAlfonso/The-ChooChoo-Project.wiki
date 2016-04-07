@@ -36,6 +36,6 @@ Day 9: Roles chosen. Jeff: Github and track program. Parker: Station and red sto
 
 ![](http://stream1.gifsoup.com/view4/1569416/halo-2-loading-screen-o.gif)
 
-Day 10: Working on project
+Day 10: Coding track and stations. Part 1
 
 ![](http://i100.photobucket.com/albums/m8/crash785835/halo3d.gif)
