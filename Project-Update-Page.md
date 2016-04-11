@@ -42,4 +42,4 @@ Day 10: Coding track and stations. Part 1
 
 Day 11: Coding track and stations. Part 2
 
-![](Day 10: Coding track and stations. Part 1)
+![](http://i.imgur.com/qFYnwoq.gif?1)
