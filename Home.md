@@ -21,3 +21,5 @@ The Sidebar includes the following;
 -A Project Page which includes project details and answers questions about the project.
 
 -An Update page, to view the project's progress and look at some sick gifs.
+
+-A sample page called Turtle Tinkering also exists. This page includes sample of code that we've written.
