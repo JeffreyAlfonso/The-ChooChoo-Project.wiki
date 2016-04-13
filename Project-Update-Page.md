@@ -43,3 +43,7 @@ Day 10: Coding track and stations. Part 1
 Day 11: Coding track and stations. Part 2
 
 ![](http://i.imgur.com/qFYnwoq.gif?1)
+
+Day 12: Coding track and stations. Part 3
+
+![](http://i587.photobucket.com/albums/ss318/crusnik18/Halo.gif)
