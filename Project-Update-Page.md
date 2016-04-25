@@ -57,3 +57,7 @@ Day 14: Coding track and stations. Part 4
 ![](http://i2.kym-cdn.com/photos/images/newsfeed/000/864/579/7b9.gif)
 
 Day 15: Coding track and stations. Part 5
+
+![](http://1.bp.blogspot.com/-ETtJlH1EJnM/UgQw8ZIIJJI/AAAAAAAAY0M/r50YFQDkYRE/s400/Halo_Reach_Animated_GIF_by_GemstoneStudios.gif)
+
+Day 16: Coding track and stations. Part 6
