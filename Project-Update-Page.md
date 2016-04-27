@@ -61,3 +61,5 @@ Day 15: Coding track and stations. Part 5
 ![](http://1.bp.blogspot.com/-ETtJlH1EJnM/UgQw8ZIIJJI/AAAAAAAAY0M/r50YFQDkYRE/s400/Halo_Reach_Animated_GIF_by_GemstoneStudios.gif)
 
 Day 16: Coding track and stations. Part 6
+
+![](http://i.makeagif.com/media/10-06-2015/n-HH7d.gif)
