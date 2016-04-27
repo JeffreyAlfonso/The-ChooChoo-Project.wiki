@@ -63,3 +63,5 @@ Day 15: Coding track and stations. Part 5
 Day 16: Coding track and stations. Part 6
 
 ![](http://i.makeagif.com/media/10-06-2015/n-HH7d.gif)
+
+Day 17: Adding a computer dynamic signal system
