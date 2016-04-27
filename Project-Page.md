@@ -14,3 +14,5 @@ Section 4: How far into this project are we? The easiest question of all. There 
 
 Section 5; As of 27/04/16, the project has been revised at the request of a superior. The new track layout includes a computer to recognize the signal of an oncoming minecart using a detector rail and a redstone signal. Using this, we can expand on our project to be the dynamic train system it is planned to be.
 
+![](http://s32.postimg.org/ttu89s9yt/new_track.png)
+
