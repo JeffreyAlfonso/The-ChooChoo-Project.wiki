@@ -12,4 +12,5 @@ Section 3: How will it look? Simple, a prototype has been made that outlines the
 
 Section 4: How far into this project are we? The easiest question of all. There exists a project update page which includes cute gifs and short updates. Code is uploaded into the code section of this page under a Read.me called Turtle Tinkering.
 
-Section 5: For the future, it would be  great if we could get the turtles to control and take care of the train station wirelessly without our help.
+Section 5; As of 27/04/16, the project has been revised at the request of a superior. The new track layout includes a computer to recognize the signal of an oncoming minecart using a detector rail and a redstone signal. Using this, we can expand on our project to be the dynamic train system it is planned to be.
+
