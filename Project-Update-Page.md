@@ -65,3 +65,5 @@ Day 16: Coding track and stations. Part 6
 ![](http://i.makeagif.com/media/10-06-2015/n-HH7d.gif)
 
 Day 17: Adding a computer dynamic signal system
+
+![](http://vignette4.wikia.nocookie.net/halo/images/a/a2/Spartan_fight.gif/revision/latest?cb=20120626203459)
