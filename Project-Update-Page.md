@@ -36,7 +36,7 @@ Day 9: Roles chosen. Jeff: Github and track program. Parker: Station and red sto
 
 ![](http://stream1.gifsoup.com/view4/1569416/halo-2-loading-screen-o.gif)
 
-Day 10: Coding track and stations. Part 1
+Day 10: Coding track and stations.
 
 ![](http://i100.photobucket.com/albums/m8/crash785835/halo3d.gif)
 
@@ -67,3 +67,5 @@ Day 16: Coding track and stations. Part 6
 Day 17: Adding a computer dynamic signal system
 
 ![](http://vignette4.wikia.nocookie.net/halo/images/a/a2/Spartan_fight.gif/revision/latest?cb=20120626203459)
+
+Day 17: Adding a computer dynamic signal system. Part 2
