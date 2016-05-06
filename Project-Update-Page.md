@@ -68,4 +68,8 @@ Day 17: Adding a computer dynamic signal system
 
 ![](http://vignette4.wikia.nocookie.net/halo/images/a/a2/Spartan_fight.gif/revision/latest?cb=20120626203459)
 
-Day 17: Adding a computer dynamic signal system. Part 2
+Day 18: Adding a computer dynamic signal system. Part 2
+
+(insert gif here)
+
+Day 19: Adding a computer dynamic signal system. Part 3
