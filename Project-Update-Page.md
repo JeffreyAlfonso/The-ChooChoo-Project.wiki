@@ -73,3 +73,7 @@ Day 18: Adding a computer dynamic signal system. Part 2
 (insert gif here)
 
 Day 19: Adding a computer dynamic signal system. Part 3
+
+(insert gif here)
+
+Day 20: Adding a computer dynamic signal system. Part 4
