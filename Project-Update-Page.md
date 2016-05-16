@@ -70,10 +70,10 @@ Day 17: Adding a computer dynamic signal system
 
 Day 18: Adding a computer dynamic signal system. Part 2
 
-(insert gif here)
+![](http://stream1.gifsoup.com/view2/1902919/halo-hold-me-o.gif)
 
 Day 19: Adding a computer dynamic signal system. Part 3
 
-(insert gif here)
+![](https://media3.giphy.com/media/9DFC8IfKYNvSU/200.gif)
 
 Day 20: Adding a computer dynamic signal system. Part 4
